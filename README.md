@@ -1,2 +1,4 @@
 # identidock-cg
-Examplar identidock application running on Chainguard Images
+Toy identidock application running on Chainguard Images.
+
+For demo purposes only.
